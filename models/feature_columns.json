@@ -1,0 +1,20 @@
+[
+  "file_size",
+  "pdf_version",
+  "page_count",
+  "object_count",
+  "stream_count",
+  "xref_stream_count",
+  "javascript_count",
+  "js_count",
+  "open_action_count",
+  "additional_action_count",
+  "embedded_file_count",
+  "launch_count",
+  "acroform_count",
+  "xfa_count",
+  "encrypt_count",
+  "metadata_count",
+  "uri_count",
+  "object_stream_count"
+]
